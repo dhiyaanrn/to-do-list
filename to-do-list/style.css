@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to top, #f9a0b4, #ffeff2);
+    padding: 10px;
+}
+
+.to-do-list {
+    width: 100%;
+    max-width: 550px;
+    background: white;
+    margin: 100px auto 20px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.to-do-list h1 {
+    color: #412231;
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.list {
+    margin-top: 20px;
+    margin-bottom: 40x;
+    align-items: center;
+    width: 100%;
+    padding-left: 10px;
+}
+
+.input-box {
+    display: flex;
+    margin: 20px 0 10px 0;
+    align-items: center;
+    background: #ebe0e5;
+    border-radius: 30px;
+    padding-right: 12px;
+
+}
+
+#input-text {
+    padding: 9px 12px;
+    flex: 1;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+}
+
+
+#addBtn {
+    border: none;
+    background: transparent;
+    color: #412231;
+    font-size: 16px;
+}
+
+.filter {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.filter button {
+    border: none;
+    border-radius: 18px;
+    padding: 6px 12px;
+
+}
+
+ul {
+    width: 100%;
+    padding-left: 10px;
+}
+
+ul li {
+    list-style: none;
+    font-size: 16px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 10px 0;
+    gap: 10px;
+}
+
+.hide {
+    display: none;
+}
